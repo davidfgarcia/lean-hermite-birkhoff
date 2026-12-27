@@ -1,0 +1,25 @@
+# Lean formalizations of results on Hermite–Birkhoff data and moving least squares
+
+This repository contains Lean 4 statements and machine-checked proofs of results from the paper
+
+> David Figueiras-Garcia, *Exact reproduction of Hermite–Birkhoff data by singular-weight moving least squares*, [arXiv:2612.08061v2](https://arxiv.org/abs/2612.08061v2).
+
+Each folder is a complete Lean project. It can be checked without the others. The numbers of the results are those of version 2 of the paper.
+
+| Folder | Results in the paper | Subject |
+| --- | --- | --- |
+| [hermite-data](hermite-data) | Corollaries 4.7 and 4.12 | Exact reproduction and sharpness of classical Hermite data |
+
+In each folder, `Challenge.lean` contains the statements, `Solution.lean` the proofs, `README.md` an explanation in ordinary mathematical language, and `formalization.yaml` the sources and how the work was made.
+
+To check a folder, run this inside it:
+
+```
+lake exe cache get
+lake build
+lake comparator
+```
+
+## Licence
+
+Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). The code that accompanies the paper is in [a separate repository](https://github.com/davidfgarcia/public-hermite-birkhoff) and has its own licence.

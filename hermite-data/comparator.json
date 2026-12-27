@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Solution",
+  "theorem_names": [
+    "result1",
+    "result2"
+  ]
+}
