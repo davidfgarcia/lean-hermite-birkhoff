@@ -20,6 +20,8 @@ lake build
 lake comparator
 ```
 
+The last command compares the proofs with the statements in a sandbox. It needs Linux with bubblewrap.
+
 ## Licence
 
 Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). The code that accompanies the paper is in [a separate repository](https://github.com/davidfgarcia/public-hermite-birkhoff) and has its own licence.
