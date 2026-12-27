@@ -26,4 +26,4 @@ The last command compares the proofs with the statements in a sandbox. It needs 
 
 ## Licence
 
-Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). This licence does not cover the paper's code repository named above.
+Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). This licence does not cover the paper or the paper's code repository named above.
