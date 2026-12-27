@@ -4,6 +4,8 @@ This repository contains Lean 4 statements and machine-checked proofs of results
 
 > David Figueiras-Garcia, *Exact reproduction of Hermite–Birkhoff data by singular-weight moving least squares*, [arXiv:2612.08061v2](https://arxiv.org/abs/2612.08061v2).
 
+The code, exact verification scripts, results and figures for the paper are in a separate repository, [public-hermite-birkhoff](https://github.com/davidfgarcia/public-hermite-birkhoff), under its own licence, PolyForm Noncommercial 1.0.0.
+
 Each folder is a complete Lean project. It can be checked without the others. The numbers of the results are those of version 2 of the paper.
 
 | Folder | Results in the paper | Subject |
@@ -24,4 +26,4 @@ The last command compares the proofs with the statements in a sandbox. It needs 
 
 ## Licence
 
-Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). The code that accompanies the paper is in [a separate repository](https://github.com/davidfgarcia/public-hermite-birkhoff) and has its own licence.
+Copyright (c) 2026 David Figueiras-Garcia. Released under CC-BY-NC-4.0. See [LICENSE](LICENSE). This licence does not cover the paper's code repository named above.
