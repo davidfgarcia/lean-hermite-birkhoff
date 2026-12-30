@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Solution",
+  "theorem_names": [
+    "proposition_5_1_one_dimensional_counterexample",
+    "proposition_5_2_two_dimensional_counterexample",
+    "proposition_5_3_completion_of_differential_data"
+  ]
+}

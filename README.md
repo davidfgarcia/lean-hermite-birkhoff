@@ -14,6 +14,7 @@ Each folder is a complete Lean project. It can be checked without the others. Th
 | [error-formula](error-formula) | Theorem 4.1, Theorem 4.4, Corollary 4.5, Theorem 4.6, Proposition 4.10 | Exact reproduction and finite error expansions for Hermite–Birkhoff data by singular-weight moving least squares |
 | [when-each-condition-is-needed](when-each-condition-is-needed) | Theorem 4.13, Theorem 4.14, Proposition 4.18, Proposition 4.19 | Frozen-minimizer error formulas and exact reproduction in singular-weight moving least squares |
 | [convergence](convergence) | Theorem 6.1 (Convergence) | Uniform derivative convergence for singular-weight moving least squares with Hermite–Birkhoff data |
+| [counterexamples-and-completion](counterexamples-and-completion) | Propositions 5.1, 5.2 and 5.3 | Counterexamples and completion for Hermite–Birkhoff moving least squares |
 
 In each folder, `Challenge.lean` contains the statements, `Solution.lean` the proofs, `README.md` an explanation in ordinary mathematical language, and `formalization.yaml` the sources and how the work was made.
 
