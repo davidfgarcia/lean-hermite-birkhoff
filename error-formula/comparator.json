@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Solution",
+  "theorem_names": [
+    "theorem_4_1_structure_near_a_node",
+    "theorem_4_4_error_representation",
+    "corollary_4_5_sufficient_condition_for_exact_reproduction",
+    "theorem_4_6_exact_finite_expansion",
+    "proposition_4_10_leading_order_necessity"
+  ]
+}

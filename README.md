@@ -11,6 +11,7 @@ Each folder is a complete Lean project. It can be checked without the others. Th
 | Folder | Results in the paper | Subject |
 | --- | --- | --- |
 | [hermite-data](hermite-data) | Corollaries 4.7 and 4.12 | Exact reproduction and sharpness of classical Hermite data |
+| [error-formula](error-formula) | Theorem 4.1, Theorem 4.4, Corollary 4.5, Theorem 4.6, Proposition 4.10 | Exact reproduction and finite error expansions for Hermite–Birkhoff data by singular-weight moving least squares |
 
 In each folder, `Challenge.lean` contains the statements, `Solution.lean` the proofs, `README.md` an explanation in ordinary mathematical language, and `formalization.yaml` the sources and how the work was made.
 
