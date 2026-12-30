@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Solution",
+  "theorem_names": [
+    "theorem_4_13_error_representation_in_frozen_form",
+    "theorem_4_14_frozen_minimizer",
+    "proposition_4_18_algebraic_dichotomy_in_node_positions",
+    "proposition_4_19_two_node_obstruction_to_exact_reproduction"
+  ]
+}
