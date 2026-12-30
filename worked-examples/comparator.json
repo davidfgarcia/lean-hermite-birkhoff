@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Solution",
+  "theorem_names": [
+    "example_4_20_exceptional_exact_reproduction_through",
+    "example_4_23_failure_of_generic_necessity_for_nonhomogeneous"
+  ]
+}
